@@ -22,3 +22,39 @@ The short version is made from the opening sentences of the best matching passag
 ## Data and privacy
 
 PDFs are read and searched in the browser. StudyShelf does not upload them to a server or save them between visits; reload the page and add the PDFs again. PDF.js is loaded from cdnjs to read PDF text, so an internet connection is needed. Search works best with PDFs that contain selectable text; scanned image PDFs need OCR before use.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart LR
+    repo["Study-Shelf"] --> status["Scaffold / Placeholder"]
+    status --> docs["README & License"]
+    status --> next["Future Implementation"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `Study-Shelf` |
+| **Status** | Placeholder / scaffold |
+| **Files (tracked scope)** | 2 |
+| **Primary Languages** | HTML (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `index.html` | File | 1 | Web application entry page |
+| `README.md` | File | 1 | Project documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
